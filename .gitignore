@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# runtime state and secrets: never commit
+.env
+*.env
+config.toml
+/data/
+*.sqlite
+*.sqlite3
+KILL
